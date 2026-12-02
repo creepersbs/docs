@@ -109,12 +109,7 @@
     "drilldown": false
   },
   "seo": {
-    "indexing": "navigable",
-    "organization": {
-      "name": "CREATIVITATIS",
-      "legalName": "CREATIVITATIS",
-      "url": "https://creativitatis.dev"
-    }
+    "indexing": "navigable"
   },
   "markdown": {
     "schema": true
