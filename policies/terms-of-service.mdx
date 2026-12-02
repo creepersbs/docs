@@ -23,32 +23,31 @@ The source code in this repository is licensed under the MIT License. That licen
 
 ## Request process
 
-<AccordionGroup>
-  <Accordion title="Templates and formatting">
-    All requests must use the official templates:
+<Accordion title="Templates and formatting">
+  All requests must use the official templates:
 
-    - **Single TLD:** [`domains/template.json`](https://github.com/creepersbs/register/blob/main/domains/template.json)
-    - **All TLDs at once:** [`domains/complete.template.json`](https://github.com/creepersbs/register/blob/main/domains/complete.template.json)
+  - **Single TLD:** [`domains/template.json`](https://github.com/creepersbs/register/blob/main/domains/template.json)
+  - **All TLDs at once:** [`domains/complete.template.json`](https://github.com/creepersbs/register/blob/main/domains/complete.template.json)
 
-    Requests that do not follow the templates, or that contain false or incomplete information, may be rejected without explanation.
-  </Accordion>
+  Requests that do not follow the templates, or that contain false or incomplete information, may be rejected without explanation.
+</Accordion>
 
-  <Accordion title="Zero-Manual-Fix Policy">
-    CH enforces a strict **Zero-Manual-Fix Policy**. You are solely responsible for ensuring your PR is correctly formatted before submission:
+<Accordion title="Zero-Manual-Fix Policy">
+  CH enforces a strict **Zero-Manual-Fix Policy**. You are solely responsible for ensuring your PR is correctly formatted before submission:
 
-    - **JSON must be valid.** Syntax errors will cause your PR to be rejected or deferred until you fix them yourself — staff will not correct them for you.
-    - **Files must be in the correct directory.** Staff will no longer move or rename files on your behalf.
-    - **No placeholder targets.** Requests must point to an already existing, functional service. Pointing to `localhost`, `test`, `1.1.1.1`, `0.0.0.0`, or similar placeholder addresses is strictly forbidden.
+  - **JSON must be valid.** Syntax errors will cause your PR to be rejected or deferred until you fix them yourself — staff will not correct them for you.
+  - **Files must be in the correct directory.** Staff will no longer move or rename files on your behalf.
+  - **No placeholder targets.** Requests must point to an already existing, functional service. Pointing to `localhost`, `test`, `1.1.1.1`, `0.0.0.0`, or similar placeholder addresses is strictly forbidden.
 
-    If you have questions before submitting, [open an issue](https://github.com/creepersbs/register/issues/new).
-  </Accordion>
-</AccordionGroup>
+  If you have questions before submitting, [open an issue](https://github.com/creepersbs/register/issues/new).
+</Accordion>
 
 ## Your responsibilities
 
 You are solely responsible for:
 
 - DNS configuration and ongoing management
+- The private info you add on the file itself: emails, usernames, IPs, etc..
 - All content hosted on your subdomain
 - Every website, service, application, or server reachable through the subdomain
 - Compliance with all applicable laws and regulations
@@ -84,6 +83,14 @@ To complete a transfer, you must be a member of the official Discord server and 
 
 Domains that are removed for serious violations are placed in the `/blacklisted` folder and cannot be reregistered by anyone.
 
+## Privacy
+
+If you're concerned about the privacy of the userbase you have to aknowledge this: <br /><br />Because the registration system currently operates through a public GitHub repository, **any information submitted in your registration files is publicly visible** to everyone (including in the Git commit history).
+
+<Warning>
+  To protect your personal data, **use a secondary or alias email address** for your request. Make sure you can receive emails at that address, as CH may use it to contact you regarding your subdomain.
+</Warning>
+
 ## Disclaimer
 
 <Warning>
@@ -92,4 +99,4 @@ Domains that are removed for serious violations are placed in the `/blacklisted`
 
 ---
 
-**Last updated:** 04-17-2026
+**Last updated:** 12-02-2026
