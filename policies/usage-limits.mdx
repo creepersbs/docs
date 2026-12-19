@@ -1,6 +1,6 @@
 ---
 title: "Subdomain registration limits per creepers.sbs account"
-description: "Standard limit is 2 subdomains per TLD (8 total). Legacy users pre-02-24-2026 may hold up to 10. Includes anti-alt-account policy and per-TLD breakdown."
+description: "Standard limit is 2 subdomains per TLD (8 total). Legacy users pre-02-24-2026 may hold up to 12. Includes anti-alt-account policy and per-TLD breakdown."
 ---
 
 To keep the registry fair and sustainable, CH enforces per-account limits on how many subdomains you can hold across all available TLDs. These limits apply regardless of how many GitHub accounts you use — creating alternate accounts to bypass them is a violation of the Terms of Service.
@@ -16,7 +16,7 @@ Each account is entitled to **2 subdomains per TLD**, for a maximum of **8 subdo
 | creepers.pro | 2 |
 | creepers.lol | 2 |
 | a-dev.sbs | **TBD** |
-| **Total** | **10** |
+| **Total** | **8** |
 
 <Info>
   Limits may change. Check the [changelogs](https://github.com/creepersbs/register/blob/main/changelogs) to stay up to date.
@@ -24,20 +24,20 @@ Each account is entitled to **2 subdomains per TLD**, for a maximum of **8 subdo
 
 ## Registrations are per-TLD, not cross-TLD
 
-Claiming `myname.creepers.sbs` does **not** automatically reserve `myname.creepers.cloud`, `myname.creepers.pro`, or `myname.creepers.lol`. Each TLD is treated as a separate registration. If you want the same name on multiple TLDs, you must submit a separate PR for each one (subject to the per-TLD limit).
+Claiming `myname.creepers.sbs` **does** automatically reserve `myname.creepers.cloud`, `myname.creepers.pro`, or `myname.creepers.lol,` etc... If you want the same name on multiple TLDs, you can use the [complete.template.json](https://github.com/creepersbs/register/blob/main/domains/complete.template.json) file as model.
 
 ## Legacy users (pre 02-24-2026)
 
-If you successfully had a PR merged **before 02-24-2026 (CET)**, you qualify for a grandfathering exception on the two original TLDs.
+If you successfully had a PR merged **before 02-24-2026 (CET)**, you qualify for a grandfathering exception on the two original TLDs, which is now extended to the other current active domains... excluding the following: `a-dev.sbs`. These limits are yet to be defined so watch out cause I might change how this whole process works.
 
 | TLD | Legacy max | Standard max |
 | --- | --- | --- |
 | creepers.sbs | 3 | 2 |
 | creepers.cloud | 3 | 2 |
-| creepers.pro | 2 | 2 |
-| creepers.lol | 2 | 2 |
-| a-dev.sbs | (**TBD**, 2 atm) | (**TBD**, 2 atm) |
-| **Legacy total** | **10** | **8** |
+| creepers.pro | 3 | 2 |
+| creepers.lol | 3 | 2 |
+| a-dev.sbs | (**TBD**) | (**TBD**) |
+| **Legacy total** | **12** | **8** |
 
 <Warning>
   If any of your legacy subdomains are removed due to a ToS violation or a valid third-party takedown request, you **cannot recover the legacy slot**. Once removed, that TLD reverts to the standard 2-subdomain limit for your account — permanently.

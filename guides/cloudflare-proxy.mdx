@@ -23,7 +23,7 @@ Set `"proxy": "true"` when you are hosting a **standard website or web applicati
 ```json
 {
   "record": {
-    "A": ["198.51.100.10"]
+    "A": "198.51.100.10"
   },
   "proxy": "true"
 }
@@ -40,7 +40,7 @@ Set `"proxy": "false"` for any service that does not use standard HTTP/HTTPS, or
     ```json
     {
       "record": {
-        "A": ["198.51.100.50"],
+        "A": "198.51.100.50",
         "SRV": [
           {
             "content": "_minecraft._tcp",

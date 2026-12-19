@@ -12,7 +12,7 @@ import SnippetIntro from '/snippets/snippet-intro.mdx';
 An `A` record maps your subdomain to one or more IPv4 addresses. The value is an array of strings, so you can list multiple IPs for basic load balancing or redundancy.
 
 ```json
-"A": ["198.51.100.10", "198.51.100.11"]
+"A": "198.51.100.10"
 ```
 
 ## AAAA — IPv6 address
@@ -20,7 +20,7 @@ An `A` record maps your subdomain to one or more IPv4 addresses. The value is an
 An `AAAA` record maps your subdomain to one or more IPv6 addresses. Like `A`, the value is an array.
 
 ```json
-"AAAA": ["2001:db8::1", "2001:db8::2"]
+"AAAA": "2001:db8::1"
 ```
 
 ## CNAME — canonical name (alias)
@@ -74,7 +74,7 @@ An `NS` record delegates DNS control of your subdomain to a set of name servers 
 A `TXT` record stores arbitrary text data. It is commonly used for domain ownership verification (e.g., Google Search Console, email authentication). The value is an array of strings, allowing multiple entries.
 
 ```json
-"TXT": ["google-site-verification=Xk9mN2pQ7rL3vW8yZ1"]
+"TXT": ["google-site-verification=Xk9mN2pQ7rL3vW8yZ1", "another_verification=12345..."]
 ```
 
 `TXT` is the only record type that can coexist alongside a `CNAME` for the same subdomain name.
@@ -137,10 +137,10 @@ A `RED` record is not like every other record as it officially doesn't exists an
   <Accordion title="Personalization">
     You can add multiple type of redirects, such as:
 
-    - 301
-    - 302
-    - 307
-    - masked <br />
+    - 301 - permanent
+    - 302 - moved
+    - 307 - temp
+    - masked - the name suggest what it does already<br />
   </Accordion>
 
   <Accordion title="Example as `Standalone`">
